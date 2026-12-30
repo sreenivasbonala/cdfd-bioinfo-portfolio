@@ -1,0 +1,4 @@
+model,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,eur_recall_mean,eur_recall_std
+LogisticRegression,0.9814,0.01,0.9792,0.0106,0.9753,0.0201
+RandomForest,0.9698,0.0158,0.965,0.0176,0.9673,0.0301
+PyTorch MLP,0.9697,0.0153,0.966,0.0163,0.967,0.0165

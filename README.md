@@ -8,7 +8,7 @@ Hands-on, reproducible bioinformatics mini-projects aligned with the research th
 
 | Track | Real Public Dataset | Methods & Tools | Key Verified Results |
 |---|---|---|---|
-| **A. Forensic AI-SNPs, LD & Microhaplotypes** | **1000 Genomes 30× GRCh38 `chr22`** (5 regions, 18 Mb, `n=859` unrelated founders, `50,553` phased bi-allelic SNPs, MAF ≥ 0.05) | `bcftools`, `PLINK v1.9/v2.0` (`--r2`, `--hardy`), PCA, Hudson `Fst`, Rosenberg's `In`, `He`/`PIC`/`RMP`/`PD`, Microhaplotype $A_e$/Entropy, leak-free 5-fold CV & degraded-DNA dropout (`scikit-learn`) | **6,346** microhaplotypes (`Ae ≥ 2.2`; top 20 mean `PD=0.94` vs SNP `0.43`); **Balanced 50 AI-SNP panel = `98.14% ± 1.00%` CV accuracy** (EUR recall `68.1% → 97.5%`; at **20% dropout**: `96.65%` acc, `90.4%` EUR recall). `PLINK r²` caught a long-range **`chr22:41.48–42.13 Mb` LD block** (`r² = 0.86–1.00` across up to `649 kb`!; `14/1176` pairs ≥ 0.2, `1` monomorphic SNP in SAS). |
+| **A. Forensic AI-SNPs, LD, Microhaplotypes, DL & Kinship/DVI** | **1000 Genomes 30× GRCh38 `chr22`** (5 regions, 18 Mb, `n=859` unrelated founders, `50,553` phased SNPs, MAF ≥ 0.05) | `bcftools`, `PLINK v1.9/v2.0` (`--r2`, `--hardy`), PCA, Hudson `Fst`, Rosenberg's `In`, `He`/`PIC`/`RMP`/`PD`, Microhaplotype $A_e$, `scikit-learn` + **`PyTorch 2.14` MLP**, Haldane cM **Kinship/DVI sim** (`2,731` SNPs) | **6,346** microhaplotypes (top 20 `PD=0.94` vs SNP `0.43`); **Balanced 50 AI-SNP CV:** LogReg `98.14%`, RF `96.98%`, **PyTorch MLP `96.97%`** (`96.65%` at 20% dropout); `PLINK r²` caught **`chr22:41.48–42.13 Mb` LD block** (`r²=0.86–1.00`); **DVI (`LR≥10⁴`):** PO **`100.0%`**, UN **`0.00%`** FP. |
 | **B. Ancient DNA & Local Ancestry** | **Ancient Mammoth (`JK2782`, `NC_007596.2`)** + **1000G `ASW` chr22** (`n=61`, 122 phased haplotypes, `YRI`+`CEU` refs, `49,782` SNPs, `21.3–83.5 cM`) | Docker Biocontainers: `AdapterRemoval 2.3.4` → `bwa aln 0.7.19` → `samtools 1.23.1` → `mapDamage2 2.2.3`; native **`FLARE v0.6.1`** (OpenJDK 26) | `JK2782`: **5' C→T = `17.89%`**, **3' G→A = `10.76%`**, mean **`82.9 bp`**. `ASW` `FLARE`: **AFR = `75.5%` / EUR = `24.5%`** (Delta SD `±0.031`, max `0.089`; `mu = 23.5%/76.5%`, purity `0.97–0.98`). |
 | **C. Indian Salivary Microbiome** | **Sarkar, Stoneking & Nandineni (*PLOS ONE*, 2017)** (`n=92`: East=35, North=24, South=33; `2,163,495` reads, `785` OTUs, `165` genera) | Python (`scipy`, `scikit-learn`, `matplotlib`): Shannon & Observed OTUs (Kruskal-Wallis), Bray-Curtis MDS + 999-perm PERMANOVA, Core 37 OTUs | Shannon KW: **`H = 6.864, p = 0.0323`**; Bray-Curtis PERMANOVA: **`F = 2.791, R² = 0.0590, p = 0.0020`**; notable outlier: `AS08` (East) = `68.7%` *Chromobacterium*. |
 
@@ -22,6 +22,8 @@ Hands-on, reproducible bioinformatics mini-projects aligned with the research th
 ![LD r2 Heatmap in South Asians](01_Forensics_AI_SNPs/plots/08_ld_r2_heatmap_SAS_50_AI_SNPs.png)
 ![Forensic He/PIC/PD vs Microhaplotypes](01_Forensics_AI_SNPs/plots/09_forensic_he_pic_pd_and_mh.png)
 ![Degraded-DNA Dropout Curve](01_Forensics_AI_SNPs/plots/10_degraded_dna_dropout_curve.png)
+![PyTorch MLP vs Classical ML](01_Forensics_AI_SNPs/plots/11_pytorch_mlp_vs_logreg_cv.png)
+![Forensic Kinship & DVI Simulation](01_Forensics_AI_SNPs/plots/12_kinship_dvi_ibs_and_lr_SAS.png)
 
 ### Track B — Ancient DNA Damage & Chromosome-Wide Local Ancestry (`FLARE v0.6.1`)
 ![mapDamage2 Curves](02_Ancient_DNA/plots/01_adna_mapdamage_JK2782.png)
@@ -38,7 +40,7 @@ Hands-on, reproducible bioinformatics mini-projects aligned with the research th
 
 ```text
 CDFD_Bioinfo_Prep/
-├── 01_Forensics_AI_SNPs/          # Scripts (00–04), summary CSVs, Hudson Fst, LD r², forensic & dropout reports, 10 plots
+├── 01_Forensics_AI_SNPs/          # Scripts (00–05), summary CSVs, Fst, LD r², forensic, dropout, PyTorch & Kinship/DVI reports, 12 plots
 ├── 02_Ancient_DNA/                # aDNA Biocontainers (mapDamage2) + local_ancestry/ (FLARE v0.6.1, Delta Ancestry vs cM)
 ├── 03_Microbiome_PlantFungal/     # Salivary microbiome analysis script, stats report, 4 plots & Dual RNA-Seq guide
 └── README.md
@@ -58,6 +60,7 @@ bash scripts/01_subset_and_qc.sh
 python scripts/02_ai_snps_microhaplotypes_ml.py
 python scripts/03_balanced_ai_snps_ablation.py
 python scripts/04_ld_forensic_metrics_dropout.py
+python scripts/05_pytorch_dl_and_kinship_dvi.py
 ```
 
 ### Track B — Ancient DNA (`AdapterRemoval` → `bwa aln` → `samtools` → `mapDamage2`)
