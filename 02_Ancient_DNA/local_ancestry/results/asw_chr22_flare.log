@@ -1,0 +1,30 @@
+Copyright (C) 2021-2026 Brian L. Browning
+Enter "java -jar flare.jar" to print a list of command line arguments
+
+Program             :  flare version 0.6.1 [49250163f 05-Dec-2026]
+Start Time          :  12:46 PM IST on 30 Dec 2026
+Max Memory          :  4096 MB
+
+Parameters
+  ref               :  /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/02_Ancient_DNA/local_ancestry/data/ref_matched_chr22.vcf.gz
+  ref-panel         :  /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/02_Ancient_DNA/local_ancestry/data/ref_panel.txt
+  gt                :  /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/02_Ancient_DNA/local_ancestry/data/asw_exact_chr22.vcf.gz
+  map               :  /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/02_Ancient_DNA/local_ancestry/data/chr22_genetic_clean.map
+  out               :  /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/02_Ancient_DNA/local_ancestry/results/asw_chr22_flare
+  array             :  false
+  min-maf           :  0.01
+  min-mac           :  2
+  probs             :  false
+  gen               :  10.0
+  em                :  true
+  update-p          :  false
+  nthreads          :  4
+  seed              :  -99999
+
+Statistics
+  reference samples :  242
+  target samples    :  61
+  markers           :  49782
+
+Wallclock Time      :  17 seconds
+End Time            :  12:46 PM IST on 30 Dec 2026

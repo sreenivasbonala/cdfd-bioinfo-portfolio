@@ -1,0 +1,27 @@
+# list of ancestries
+EUR	AFR
+
+# list of reference panels
+EUR	AFR
+
+# T: number of generations since admixture
+46.868176
+
+# mu[i]: proportion of target genotypes with ancestry i
+0.23526375	0.76473624
+
+
+# p[i][j]: probability that a model state haplotype is in reference panel j
+#          when the model state ancestry is i
+0.9796236	0.020376377
+0.029470496	0.9705295
+
+# theta[i][j]: probability that a model state haplotype and the target
+#              haplotype carry different alleles when the model state haplotype
+#              is in reference panel j and the model state ancestry is i
+1.5455335E-4	1.5455335E-4
+1.5455335E-4	1.5455335E-4
+
+# rho[i]: rate of the exponential IBD segment cM-length distribution when the
+#         most recent common ancestor precedes admixture and has ancestry i
+298.73062	387.96448

@@ -33,6 +33,9 @@
 01_Forensics_AI_SNPs/data/
 02_Ancient_DNA/data/mammoth_fastq/
 02_Ancient_DNA/data/human_bam/
+02_Ancient_DNA/local_ancestry/tools/
+02_Ancient_DNA/local_ancestry/data/targets.tsv
+02_Ancient_DNA/local_ancestry/data/*.map
 03_Microbiome_PlantFungal/salivary_microbiome/5263900/
 03_Microbiome_PlantFungal/dual_rnaseq_colletotrichum/
 
