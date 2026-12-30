@@ -1,0 +1,47 @@
+PLINK v2.0.0-b.1.4 M1 (7 Nov 2026)
+Options in effect:
+  --double-id
+  --geno 0.02
+  --maf 0.05
+  --make-pgen
+  --new-id-max-allele-len 50 truncate
+  --out /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc
+  --set-all-var-ids @:#:$r:$a
+  --vcf /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/sas_global_chr22_maf05.vcf.gz
+
+Hostname: Srinivas2003s-MacBook-Air.local
+Working directory: /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs
+Start time: Wed Dec 30 11:23:57 2026
+
+Random number seed: 1798610037
+16384 MiB RAM detected; reserving 8192 MiB for main workspace.
+Using up to 10 threads (change this with --threads).
+--vcf: 50553 variants scanned.
+--vcf:
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc-temporary.pgen
++
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc-temporary.pvar.zst
++
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc-temporary.psam
+written.
+859 samples (0 females, 0 males, 859 ambiguous; 859 founders) loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc-temporary.psam.
+50553 variants loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc-temporary.pvar.zst.
+Note: No phenotype data present.
+Calculating allele frequencies... done.
+--geno: 0 variants removed due to missing genotype data.
+0 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+50553 variants remaining after main filters.
+Writing
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.psam
+... done.
+Writing
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.pvar
+... done.
+Writing
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.pgen
+... done.
+
+End time: Wed Dec 30 11:23:58 2026

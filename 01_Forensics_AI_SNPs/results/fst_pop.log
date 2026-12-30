@@ -1,0 +1,26 @@
+PLINK v2.0.0-b.1.4 M1 (7 Nov 2026)
+Options in effect:
+  --fst PHENO1 method=hudson
+  --out /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/fst_pop
+  --pfile /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc
+  --pheno /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/within_pop.tsv
+
+Hostname: Srinivas2003s-MacBook-Air.local
+Working directory: /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs
+Start time: Wed Dec 30 11:23:58 2026
+
+Random number seed: 1798610038
+16384 MiB RAM detected; reserving 8192 MiB for main workspace.
+Using up to 10 threads (change this with --threads).
+859 samples (0 females, 0 males, 859 ambiguous; 859 founders) loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.psam.
+50553 variants loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.pvar.
+1 categorical phenotype loaded (859 values).
+--fst: Analyzing 859 samples across 8 populations.
+Autosomal --fst: done.
+Autosomal --fst: Summary written to
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/fst_pop.fst.summary
+.
+
+End time: Wed Dec 30 11:23:58 2026

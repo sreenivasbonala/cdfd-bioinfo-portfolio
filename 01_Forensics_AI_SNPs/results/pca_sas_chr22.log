@@ -1,0 +1,38 @@
+PLINK v2.0.0-b.1.4 M1 (7 Nov 2026)
+Options in effect:
+  --extract /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_ld.prune.in
+  --keep /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/sas_only_keep.tsv
+  --maf 0.01
+  --out /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/pca_sas_chr22
+  --pca 10
+  --pfile /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc
+
+Hostname: Srinivas2003s-MacBook-Air.local
+Working directory: /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs
+Start time: Wed Dec 30 11:23:58 2026
+
+Random number seed: 1798610038
+16384 MiB RAM detected; reserving 8192 MiB for main workspace.
+Using up to 10 threads (change this with --threads).
+859 samples (0 females, 0 males, 859 ambiguous; 859 founders) loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.psam.
+50553 variants loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.pvar.
+Note: No phenotype data present.
+--extract: 2760 variants remaining.
+--keep: 514 samples remaining.
+514 samples (0 females, 0 males, 514 ambiguous; 514 founders) remaining after
+main filters.
+Calculating allele frequencies... done.
+29 variants removed due to allele frequency threshold(s)
+(--maf/--max-maf/--mac/--max-mac).
+2731 variants remaining after main filters.
+Constructing GRM: done.
+Extracting eigenvalues and eigenvectors... done.
+--pca: Eigenvectors written to
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/pca_sas_chr22.eigenvec
+, and eigenvalues written to
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/pca_sas_chr22.eigenval
+.
+
+End time: Wed Dec 30 11:23:58 2026

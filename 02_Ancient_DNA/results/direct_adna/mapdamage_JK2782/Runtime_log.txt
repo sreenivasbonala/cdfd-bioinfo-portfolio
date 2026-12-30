@@ -1,0 +1,4 @@
+2026-12-30 06:14:08,926	INFO	main: Started with the command: /usr/local/bin/mapDamage -i results/direct_adna/JK2782.dedup.bam -r data/mammoth_ref/Mammoth_MT_Krause.fasta -d results/direct_adna/mapdamage_JK2782 --no-stats
+2026-12-30 06:14:08,985	DEBUG	main: BAM read in 3.183503 seconds
+2026-12-30 06:14:10,224	INFO	main: Successful run
+2026-12-30 06:14:10,224	DEBUG	main: Run completed in 4.423336 seconds

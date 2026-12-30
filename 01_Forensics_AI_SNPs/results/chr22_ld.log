@@ -1,0 +1,27 @@
+PLINK v2.0.0-b.1.4 M1 (7 Nov 2026)
+Options in effect:
+  --indep-pairwise 200 50 0.2
+  --out /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_ld
+  --pfile /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc
+
+Hostname: Srinivas2003s-MacBook-Air.local
+Working directory: /Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs
+Start time: Wed Dec 30 11:23:58 2026
+
+Random number seed: 1798610038
+16384 MiB RAM detected; reserving 8192 MiB for main workspace.
+Using up to 10 threads (change this with --threads).
+859 samples (0 females, 0 males, 859 ambiguous; 859 founders) loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.psam.
+50553 variants loaded from
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_qc.pvar.
+Note: No phenotype data present.
+Calculating allele frequencies... done.
+--indep-pairwise (1 compute thread): 47793/50553 variants removed.
+Variant lists written to
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_ld.prune.in
+and
+/Users/srinivas2003/Desktop/CDFD_Bioinfo_Prep/01_Forensics_AI_SNPs/results/chr22_ld.prune.out
+.
+
+End time: Wed Dec 30 11:23:58 2026

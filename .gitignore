@@ -1,0 +1,46 @@
+# Large raw sequencing, genotype, archive & intermediate files
+*.vcf
+*.vcf.gz
+*.tbi
+*.bcf
+*.bam
+*.bai
+*.sam
+*.sai
+*.fq
+*.fq.gz
+*.fastq
+*.fastq.gz
+*.gz
+*.rar
+*.zip
+*.tar.gz
+*.prune.out
+*.pgen
+*.pvar
+*.psam
+*.pvar.zst
+*.fasta.amb
+*.fasta.ann
+*.fasta.bwt
+*.fasta.fai
+*.fasta.pac
+*.fasta.sa
+*.dict
+*.fst.var
+
+# Downloaded third-party datasets (re-download using provided scripts/links)
+01_Forensics_AI_SNPs/data/
+02_Ancient_DNA/data/mammoth_fastq/
+02_Ancient_DNA/data/human_bam/
+03_Microbiome_PlantFungal/salivary_microbiome/5263900/
+03_Microbiome_PlantFungal/dual_rnaseq_colletotrichum/
+
+# Nextflow / Python / macOS / local temp
+results/work/
+.nextflow/
+.nextflow.log*
+__pycache__/
+*.pyc
+.DS_Store
+*.tmp
