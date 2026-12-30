@@ -88,3 +88,4 @@ On macOS with Homebrew PuTTY installed, `/opt/homebrew/bin/plink` may resolve to
 - **1000 Genomes Project (IGSR):** High-coverage 30× GRCh38 phased panel (`https://www.internationalgenome.org/`).
 - **`nf-core/test-datasets` (`eager` branch):** Ancient Mammoth (`JK2782`, `NC_007596.2`) and human (`JK2067`) test data.
 - **Sarkar A, Stoneking M, Nandineni MR (2017):** *Unraveling the human salivary microbiome diversity in Indian populations*, PLOS ONE (CC BY 4.0).
+# cdfd-bioinfo-portfolio
